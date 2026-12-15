@@ -8,7 +8,6 @@ nothing = None           # NoneType
 numbers = [1, 2, 3]      # list
 person = {"name": "Дмитро", "group": "11-кі"}  # dict
 coordinates = (10, 20)   # tuple
-unique = {1, 2, 3}       # set
 
 print(name, type(name))
 print(age, type(age))
@@ -18,7 +17,6 @@ print(nothing, type(nothing))
 print(numbers, type(numbers))
 print(person, type(person))
 print(coordinates, type(coordinates))
-print(unique, type(unique))
 
 a = 10
 b = 3
