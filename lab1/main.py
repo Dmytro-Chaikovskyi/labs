@@ -31,24 +31,3 @@ print(a / b)
 print(a // b)
 print(a % b)
 print(a ** b)
-
-# Оператор присвоєння
-a += 2
-print(a)
-
-# Оператори порівняння
-print(a > b)
-print(a < b)
-print(a >= b)
-print(a <= b)
-print(a == b)
-print(a != b)
-
-# Логічні оператори
-print(a > 5 and b > 1)
-print(a > 20 or b > 1)
-print(not a > 20)
-
-# Оператори належності та тотожності
-print(2 in numbers)
-print(nothing is None)
